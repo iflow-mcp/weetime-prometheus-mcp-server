@@ -1,5 +1,5 @@
 {
-  "name": "prometheus-mcp-server",
+  "name": "@iflow-mcp/weetime_prometheus_mcp_server",
   "version": "1.0.0",
   "main": "build/index.js",
   "type": "module",
